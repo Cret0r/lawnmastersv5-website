@@ -8,9 +8,9 @@ import Image from "next/image"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Before & After Lawn Care Gallery — Covington, GA",
+  title: "Before & After Landscaping Gallery — Covington, GA",
   description:
-    "See real before and after lawn transformations by Lawn Masters V5 in Covington and Conyers, GA.",
+    "See real before and after property transformations by Lawn Masters V5 in Covington and Conyers, GA.",
   alternates: { canonical: "/gallery" },
 }
 
@@ -98,9 +98,11 @@ export default async function ProjectsPage() {
             </div>
             <div>
               <div className="text-4xl sm:text-5xl font-bold text-primary mb-2 font-serif">
-                Guaranteed
+                Walk-Through Guarantee
               </div>
-              <div className="text-muted-foreground text-sm">Not right? We redo it free</div>
+              <div className="text-muted-foreground text-sm">
+                We walk the finished job with you and fix anything in the agreed work before we leave.
+              </div>
             </div>
           </div>
         </div>

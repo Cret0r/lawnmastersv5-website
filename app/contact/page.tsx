@@ -10,8 +10,8 @@ import Link from "next/link"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
-  title: "Contact Lawn Masters V5 — Lawn Care in Covington, GA",
-  description: `Call or text ${BUSINESS.phoneDisplay} for lawn care, landscaping, and pressure washing in Covington, GA. Tap a service, leave your number, get a quote by text.`,
+  title: "Contact Lawn Masters V5 — Landscaping in Covington, GA",
+  description: `Call or text ${BUSINESS.phoneDisplay} for landscaping, property cleanups, and pressure washing in Covington, GA. Tap a service, leave your number, get a quote by text.`,
   alternates: { canonical: "/contact" },
 }
 

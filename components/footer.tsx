@@ -27,7 +27,7 @@ export function Footer() {
             <ul className="space-y-2.5">
               <li>
                 <Link href="/services" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
-                  Lawn Care
+                  Flower Bed Makeovers
                 </Link>
               </li>
               <li>

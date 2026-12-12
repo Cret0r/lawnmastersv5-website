@@ -11,7 +11,6 @@ import { reviews, googleReviewLink } from "@/lib/reviews-data"
 import { BUSINESS } from "@/lib/business-info"
 import { getFeaturedGalleryItems } from "@/lib/gallery"
 import {
-  Scissors,
   Flower2,
   TreePine,
   Fence,
@@ -35,8 +34,8 @@ import Image from "next/image"
 import Link from "next/link"
 
 export const metadata: Metadata = {
-  title: "Property Transformations & Lawn Care in Covington, GA — Lawn Masters V5",
-  description: `We transform overgrown, neglected properties in Covington & Conyers, GA — cleanups, mulch, pressure washing, shrub care — often in one day. Free estimates, walk-through guarantee. Call ${BUSINESS.phoneDisplay}. Se Habla Español.`,
+  title: "Property Transformations & Landscaping in Covington, GA — Lawn Masters V5",
+  description: `We transform overgrown, neglected properties in Covington & Conyers, GA — bed makeovers, hardscape beds, pressure washing, full property cleanups — often in one day. Free estimates, walk-through guarantee. Call ${BUSINESS.phoneDisplay}. Se Habla Español.`,
   alternates: { canonical: "/" },
 }
 
@@ -45,42 +44,37 @@ export default async function Home() {
   // (scripts/007). Empty until the owner features something — no
   // hardcoded fallback (session 17).
   const featured = await getFeaturedGalleryItems()
-  // Transformation-first order (docs/OFFERS.md) — maintenance deliberately last.
+  // Winter 2026 services — exactly these 6, transformation-first.
   const services = [
     {
-      icon: LeafyGreen,
-      title: "Property Refresh & Cleanups",
-      description: "Full-yard cleanups, fresh mulch, defined beds, and haul-away — overgrown to impressive, often in one day.",
+      icon: Flower2,
+      title: "Flower Bed Makeovers",
+      description: "Weeds out, crisp edges, fresh mulch or pine straw.",
+    },
+    {
+      icon: Fence,
+      title: "Rock & Hardscape Beds",
+      description: "Low-maintenance beds that stay clean all year.",
     },
     {
       icon: SprayCan,
       title: "Pressure Washing",
-      description: "Restore driveways, sidewalks, patios, and exterior surfaces to like-new condition.",
+      description: "Driveways, sidewalks, walkways, patios.",
     },
     {
-      icon: Flower2,
-      title: "Landscape Design",
-      description: "Custom garden design, planting plans, and full landscape installations.",
-    },
-    {
-      icon: TreePine,
-      title: "Tree & Shrub Care",
-      description: "Expert pruning, shaping, removal, and planting for healthy growth.",
-    },
-    {
-      icon: Fence,
-      title: "Hardscaping",
-      description: "Patios, walkways, retaining walls, and outdoor living spaces built to last.",
+      icon: LeafyGreen,
+      title: "Leaf & Property Cleanups",
+      description: "Front and back, hauled or blown to the wood line.",
     },
     {
       icon: Droplets,
-      title: "Irrigation & Drainage",
-      description: "Efficient sprinkler systems and drainage solutions for optimal water management.",
+      title: "Exterior Window Washing",
+      description: "Streak-free glass, inside and out.",
     },
     {
-      icon: Scissors,
-      title: "Recurring Maintenance",
-      description: "Weekly and biweekly mowing routes that keep your refresh looking new. No contracts.",
+      icon: TreePine,
+      title: "Landscape Design",
+      description: "Custom garden design, planting plans, and full landscape installations.",
     },
   ]
 
@@ -209,46 +203,50 @@ export default async function Home() {
       )}
 
       {/* ════════════════ REVIEWS / SOCIAL PROOF ════════════════ */}
-      <section className="py-14 sm:py-18 bg-secondary">
-        <div className="container mx-auto px-4 sm:px-6">
-          <div className="text-center mb-10 sm:mb-14">
-            <span className="text-primary font-semibold text-sm uppercase tracking-wider">Testimonials</span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground mt-2 mb-3 text-balance">
-              What Your Neighbors Are Saying
-            </h2>
-            <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto">
-              Real reviews from homeowners in Covington and Conyers.
-            </p>
-          </div>
+      {/* Hidden entirely until real reviews are added (lib/reviews-data.ts) —
+          same pattern as the admin-controlled proof section above. */}
+      {reviews.length > 0 && (
+        <section className="py-14 sm:py-18 bg-secondary">
+          <div className="container mx-auto px-4 sm:px-6">
+            <div className="text-center mb-10 sm:mb-14">
+              <span className="text-primary font-semibold text-sm uppercase tracking-wider">Testimonials</span>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground mt-2 mb-3 text-balance">
+                What Your Neighbors Are Saying
+              </h2>
+              <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto">
+                Real reviews from homeowners in Covington and Conyers.
+              </p>
+            </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto mb-10">
-            {reviews.map((review) => (
-              <ReviewCard key={review.id} review={review} />
-            ))}
-          </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto mb-10">
+              {reviews.map((review) => (
+                <ReviewCard key={review.id} review={review} />
+              ))}
+            </div>
 
-          <div className="text-center">
-            <Button
-              asChild
-              size="lg"
-              className="bg-primary hover:bg-primary/90 text-primary-foreground text-base px-8 py-6 transition-all hover:scale-105"
-            >
-              <a
-                href={googleReviewLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2"
+            <div className="text-center">
+              <Button
+                asChild
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground text-base px-8 py-6 transition-all hover:scale-105"
               >
-                <Star className="w-5 h-5" />
-                Leave Us a Google Review
-              </a>
-            </Button>
-            <p className="text-sm text-muted-foreground mt-4">
-              Your feedback helps local businesses grow.
-            </p>
+                <a
+                  href={googleReviewLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2"
+                >
+                  <Star className="w-5 h-5" />
+                  Leave Us a Google Review
+                </a>
+              </Button>
+              <p className="text-sm text-muted-foreground mt-4">
+                Your feedback helps local businesses grow.
+              </p>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* ════════════════ GUARANTEE ════════════════ */}
       <section className="py-12 sm:py-16 bg-background">
@@ -338,9 +336,9 @@ export default async function Home() {
 
           <div className="max-w-3xl mx-auto mt-10 text-center">
             <p className="text-sm text-foreground bg-card border border-border rounded-xl px-6 py-4">
-              {sr.refreshTiers.maintenanceNote}
+              {sr.offer.bundle}
             </p>
-            <p className="text-xs text-muted-foreground mt-4">{sr.refreshTiers.disclaimer}</p>
+            <p className="text-sm text-muted-foreground mt-4">{sr.guarantee.text}</p>
           </div>
         </div>
       </section>
@@ -395,8 +393,10 @@ export default async function Home() {
             <div className="text-center flex items-center justify-center gap-3">
               <Award className="w-5 h-5 text-primary-foreground/80" />
               <div>
-                <span className="text-2xl sm:text-3xl font-bold">Guaranteed</span>
-                <span className="text-sm ml-2 text-primary-foreground/80">Not right? We redo it free</span>
+                <span className="text-2xl sm:text-3xl font-bold">Walk-Through Guarantee</span>
+                <span className="text-sm ml-2 text-primary-foreground/80">
+                  We walk the finished job with you and fix anything in the agreed work before we leave.
+                </span>
               </div>
             </div>
           </div>
@@ -468,16 +468,6 @@ export default async function Home() {
                 <span className="text-primary text-xs font-semibold uppercase tracking-wider mb-2">Featured Project</span>
                 <p className="text-primary-foreground font-bold text-xl sm:text-2xl mb-1">Complete Backyard Transformation</p>
                 <p className="text-primary-foreground/70 text-sm">Landscape design, sod installation, and stone patio</p>
-              </div>
-            </div>
-
-            <div className="relative aspect-[4/3] rounded-xl overflow-hidden group">
-              <Image src="/lawn-care-mowing-stripes.jpg" alt="Professional lawn care" fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 to-transparent flex items-end">
-                <div className="p-4">
-                  <span className="text-primary text-xs font-semibold uppercase tracking-wider">Lawn Care</span>
-                  <p className="text-primary-foreground font-semibold text-sm sm:text-base">Professional Mowing & Edging</p>
-                </div>
               </div>
             </div>
 

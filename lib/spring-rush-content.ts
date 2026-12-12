@@ -1,10 +1,8 @@
 // ═══════════════════════════════════════════════════
 // HOMEPAGE CAMPAIGN CONTENT — Central content config
-// Repositioned July 2026: transformation-first (docs/OFFERS.md).
-// Refresh tiers are the front end; recurring mowing is the back end,
-// mentioned small below the tiers and pitched at the walk-through.
-// The legacy `pricing.plans` (mowing) stays exported — /summer's
-// conversion bridge still renders it as the back-end upsell.
+// Winter 2026: landscaping/property-transformation positioning, no
+// recurring mowing service, no dollar amounts on the site — every tier
+// points to the free on-site estimate.
 // Phone/cities come from lib/business-info.ts — edit them THERE.
 // File keeps its legacy name (see docs/DECISIONS.md — rename = churn).
 // ═══════════════════════════════════════════════════
@@ -14,7 +12,7 @@ import { BUSINESS, CITIES_LINE, smsHref } from "./business-info"
 export const springRush = {
   // — Announcement Bar
   announcement: {
-    text: "Now booking property refreshes in Newton County",
+    text: "Now booking winter property refreshes · Any 2 services = 10% off · Free on-site estimates · Se Habla Español",
     cta: "Get My Free Estimate",
     href: "/quote",
   },
@@ -23,7 +21,7 @@ export const springRush = {
   hero: {
     headline: "From Overgrown to Impressive — Often in One Day",
     subheadline:
-      "Cleanups, mulch, pressure washing & shrub care in Covington & Conyers, GA. Recurring maintenance available to keep it looking new.",
+      "Bed makeovers, rock and hardscape beds, pressure washing and full property cleanups. Get your property looking right this winter.",
     noContract: "Free on-site estimates · Walk-through guarantee · Se Habla Español",
     ctaCall: { label: "Call Now", href: BUSINESS.telHref },
     ctaText: {
@@ -53,8 +51,8 @@ export const springRush = {
     headline: "Real Before & After Transformations",
   },
 
-  // — THE FRONT END: Refresh tiers (owner-confirmed prices, 7/14/2026;
-  //   Total Transformation deliberately shows Custom Quote on the site)
+  // — THE FRONT END: Refresh tiers. No dollar amounts on the site — every
+  //   tier points to the free on-site estimate (owner rule, winter 2026).
   refreshTiers: {
     headline: "Property Refresh Packages",
     subheadline:
@@ -63,7 +61,7 @@ export const springRush = {
       {
         name: "Curb Appeal Refresh",
         badge: "Front of House",
-        price: "from $349*",
+        price: "Free on-site estimate",
         promise: "The front of your house looks new by dinner.",
         features: [
           "Front beds weeded, edged & mulched",
@@ -75,7 +73,7 @@ export const springRush = {
       {
         name: "Full Property Refresh",
         badge: "Most Popular",
-        price: "from $749*",
+        price: "Free on-site estimate",
         promise: "Your whole property, back under control, in one day.",
         features: [
           "Full yard cleanup & haul-away",
@@ -88,70 +86,21 @@ export const springRush = {
       {
         name: "Total Transformation",
         badge: "Overgrown & Pre-Sale",
-        price: "Custom Quote",
+        price: "Free on-site estimate",
         promise: "Neglected to knockout — usually within 48 hours.",
         features: [
           "Lot-level clearing & haul-away",
           "Beds rebuilt with fabric & fresh mulch",
           "Full pressure wash — driveway, house, walkways",
-          "Gutters cleaned",
         ],
         highlighted: false,
       },
     ],
-    maintenanceNote:
-      "Want it to stay this way? Recurring maintenance routes are available after your refresh — priced to your property at your free estimate. No contracts, and if we ever miss a scheduled visit without notice, the next one's free.",
-    disclaimer:
-      "*Starting prices. Final quote is always given after we see the property — never a surprise, always before we start.",
   },
 
-  // — LEGACY: mowing plans (back end). Still rendered on /summer's
-  //   conversion bridge. ⚠️ Florida-era prices — GA repricing pending
-  //   (docs/ROADMAP.md). Not shown on the homepage anymore.
-  pricing: {
-    headline: "Simple, Transparent Pricing",
-    plans: [
-      {
-        name: "Biweekly Service",
-        badge: "Basic Maintenance",
-        price: "$90*",
-        period: "/month",
-        note: "2 scheduled visits",
-        features: [
-          "Professional mowing",
-          "Precision edging",
-          "Full cleanup — no clippings left behind",
-        ],
-        highlighted: false,
-      },
-      {
-        name: "Recurring Lawn Service",
-        badge: "Most Popular",
-        price: "$120*",
-        period: "/month",
-        note: "Typically 3–4 visits per month depending on season and growth.",
-        features: [
-          "Professional mowing every week",
-          "Precision edging",
-          "Full cleanup — no clippings left behind",
-          "Priority scheduling",
-        ],
-        highlighted: true,
-      },
-      {
-        name: "One-Time Cut",
-        badge: "One-Time Reset",
-        price: "$45–$55*",
-        period: "",
-        note: "per visit",
-        features: [
-          "Professional mowing",
-          "Precision edging",
-          "Full cleanup — no clippings left behind",
-        ],
-        highlighted: false,
-      },
-    ],
+  // — Winter offer block, shown near the packages.
+  offer: {
+    bundle: "Winter bundle: book any 2 services, get 10% off",
   },
 
   // — Guarantees
@@ -159,20 +108,17 @@ export const springRush = {
     // The transformation guarantee — said BEFORE the price, always.
     intro: "Our promise to you:",
     text: "When we finish, we walk the property with you. Anything you don't love, we fix on the spot — free.",
-    // The maintenance guarantee — lives with the maintenance mention.
-    missedCut:
-      "If we ever miss a scheduled service without notice, your next visit is 100% free.*",
   },
 
   // — Referral
   referral: {
-    primary: "$30 off your next service for every neighbor you send.*",
-    secondary: "And your neighbor gets $30 off their first service too.*",
+    primary: "$50 for every friend you refer.",
+    secondary: "Paid after their job is done and paid, on jobs of $150 or more.",
   },
 
   // — Service area (homepage compact version)
   serviceArea: {
-    text: `Now booking property refreshes and maintenance routes in ${CITIES_LINE}, GA, and surrounding neighborhoods.`,
+    text: `Now booking winter property refreshes in ${CITIES_LINE}, GA, and surrounding neighborhoods.`,
     cta: { label: "See If We Service Your Area", href: "/contact" },
   },
 

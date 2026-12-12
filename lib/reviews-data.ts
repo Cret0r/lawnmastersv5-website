@@ -9,29 +9,9 @@ export interface Review {
   location: string // City, GA
 }
 
-export const reviews: Review[] = [
-  {
-    id: 1,
-    rating: 5,
-    text: "Great service, always on time and very professional.",
-    customerName: "Carlos M.",
-    location: "Covington, GA",
-  },
-  {
-    id: 2,
-    rating: 5,
-    text: "Yard looks amazing after every visit. Highly recommend.",
-    customerName: "Maria G.",
-    location: "Conyers, GA",
-  },
-  {
-    id: 3,
-    rating: 5,
-    text: "Very reliable and easy to work with.",
-    customerName: "James R.",
-    location: "Covington, GA",
-  },
-]
+// Empty until real reviews are added — the reviews/testimonials sections
+// that render this array are hidden entirely while it's empty (winter 2026).
+export const reviews: Review[] = []
 
 // Google review link — points to the approved GEORGIA (Covington) Business
 // Profile. The old g.page link pointed at the Florida profile; do not revert.

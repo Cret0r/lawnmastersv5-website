@@ -10,8 +10,8 @@ describe("FAQ Page", () => {
   })
 
   it("shows question-phrased headings", () => {
-    cy.contains("h2", "How much does lawn care cost in Covington, GA?").should("be.visible")
-    cy.contains("h2", "Do you require contracts for lawn service?").should("be.visible")
+    cy.contains("h2", "How much does a property refresh cost in Covington, GA?").should("be.visible")
+    cy.contains("h2", "Do you require contracts?").should("be.visible")
     cy.contains("h2", "What's included in a property refresh?").should("be.visible")
   })
 
@@ -22,7 +22,7 @@ describe("FAQ Page", () => {
         .get()
         .join("")
       expect(combined).to.include('"FAQPage"')
-      expect(combined).to.include("How much does lawn care cost in Covington, GA?")
+      expect(combined).to.include("How much does a property refresh cost in Covington, GA?")
       expect(combined).to.include("acceptedAnswer")
     })
   })

@@ -7,9 +7,9 @@ import Image from "next/image"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
-  title: "Free Estimate — Lawn Care & Cleanups | Covington, GA",
+  title: "Free Estimate — Landscaping & Cleanups | Covington, GA",
   description:
-    "Get a free lawn care estimate in Covington, GA in two taps: pick a service, leave your number, and we text your quote — usually within the hour. No obligation.",
+    "Get a free property-refresh estimate in Covington, GA in two taps: pick a service, leave your number, and we text your quote — usually within the hour. No obligation.",
   alternates: { canonical: "/quote" },
 }
 
@@ -41,9 +41,9 @@ const steps = [
 const howToJsonLd = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  name: "How to get a free lawn care estimate from Lawn Masters V5",
+  name: "How to get a free property-refresh estimate from Lawn Masters V5",
   description:
-    "Getting a free, no-obligation lawn care or property cleanup estimate in Covington, GA takes about 10 seconds to start.",
+    "Getting a free, no-obligation landscaping or property cleanup estimate in Covington, GA takes about 10 seconds to start.",
   totalTime: "P1D",
   step: steps.map((s, i) => ({
     "@type": "HowToStep",

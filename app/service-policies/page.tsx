@@ -6,7 +6,7 @@ import { BUSINESS } from "@/lib/business-info"
 export const metadata = {
   title: "Service Policies — Lawn Masters V5 Covington, GA",
   description:
-    "Learn about Lawn Masters V5 service policies including missed cuts, weather delays, and cancellation terms in Covington, GA.",
+    "Learn about Lawn Masters V5 service policies including pricing, weather delays, and scheduling in Covington, GA.",
   alternates: { canonical: "/service-policies" },
 }
 
@@ -58,18 +58,15 @@ export default function ServicePolicies() {
                 We may reschedule services if weather makes it unsafe to work (heavy rain, lightning, extreme heat, etc.). We&apos;ll contact you to find a new date that works.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Rescheduled visits don&apos;t count as missed services, so our guarantee doesn&apos;t apply. Your account remains active and we&apos;ll get you on the schedule as soon as conditions improve.
+                A weather delay never affects your quote or your place in line — we just move the date as soon as conditions improve.
               </p>
             </section>
 
-            {/* Overgrowth or First-Cut Conditions */}
+            {/* Overgrowth Conditions */}
             <section>
-              <h2 className="text-2xl font-semibold text-foreground mb-4">Overgrowth or First-Cut Conditions</h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                If grass is significantly overgrown or hasn&apos;t been mowed in a long time, we may charge extra for the first cut or need to make multiple passes to bring it back to normal.
-              </p>
+              <h2 className="text-2xl font-semibold text-foreground mb-4">Overgrown or Neglected Properties</h2>
               <p className="text-muted-foreground leading-relaxed">
-                After the initial reset, regular pricing applies on our weekly or biweekly schedule.
+                If a property is significantly overgrown or hasn&apos;t been maintained in a long time, we may charge extra for the initial reset or need multiple visits to bring it back to normal. We&apos;ll always confirm this with you at the free on-site estimate before we start.
               </p>
             </section>
 
@@ -77,38 +74,18 @@ export default function ServicePolicies() {
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">Referral Credits</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                <strong>$30 off your next service for every neighbor you send.*</strong>
-              </p>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                <strong>And your neighbor gets $30 off their first service too.*</strong>
+                <strong>$50 for every friend you refer.</strong>
               </p>
               <p className="text-muted-foreground leading-relaxed text-sm italic">
-                *Credit is applied after your referred friend completes their first paid service. Referral offer applies once per unique referral.
-              </p>
-            </section>
-
-            {/* Guarantee Terms */}
-            <section>
-              <h2 className="text-2xl font-semibold text-foreground mb-4">Guarantee Terms</h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                <strong>If we miss a scheduled service without notice, your next cut is 100% free.*</strong> This guarantee ensures you can count on us.
-              </p>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                If you cancel or reschedule, we&apos;ll adjust your schedule accordingly. Weather delays, unsafe conditions, or access issues may result in us rescheduling — these don&apos;t trigger the guarantee.
-              </p>
-              <p className="text-muted-foreground leading-relaxed text-sm italic">
-                *Applies to verified missed services without prior notice from us. Rescheduled or customer-canceled visits do not qualify.
+                *Paid after their job is done and paid, on jobs of $150 or more.
               </p>
             </section>
 
             {/* Scheduling Changes */}
             <section>
               <h2 className="text-2xl font-semibold text-foreground mb-4">Scheduling Changes</h2>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                You can pause, cancel, or modify your plan anytime with 48 hours notice. No long-term contracts.
-              </p>
               <p className="text-muted-foreground leading-relaxed">
-                If you need to reschedule a service, let us know as soon as possible. We&apos;ll work with you to find a time that fits your schedule.
+                If you need to reschedule or cancel a booked service, let us know as soon as possible. We&apos;ll work with you to find a time that fits your schedule.
               </p>
             </section>
           </div>

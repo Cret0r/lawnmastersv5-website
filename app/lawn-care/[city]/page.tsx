@@ -11,7 +11,7 @@ import { springRush } from "@/lib/spring-rush-content"
 import { reviews } from "@/lib/reviews-data"
 import { BUSINESS, smsHref } from "@/lib/business-info"
 import { cityPages, getCityPage } from "@/lib/city-pages"
-import { Phone, MessageSquare, CheckCircle, MapPin, Scissors, Flower2, SprayCan, LeafyGreen } from "lucide-react"
+import { Phone, MessageSquare, CheckCircle, MapPin, Flower2, Fence, SprayCan, LeafyGreen, Droplets, TreePine } from "lucide-react"
 
 export function generateStaticParams() {
   return cityPages.map((c) => ({ city: c.slug }))
@@ -28,12 +28,14 @@ export async function generateMetadata({ params }: { params: Promise<{ city: str
   }
 }
 
-// Transformation-first order — maintenance deliberately last.
+// Winter 2026 services — same 6 as the homepage and /services.
 const cityServices = [
-  { icon: Flower2, title: "Property Refresh & Cleanups", description: "Full-yard cleanup, fresh mulch, defined beds, shrub shaping, and haul-away — often in one day." },
-  { icon: SprayCan, title: "Pressure Washing", description: "Driveways, siding, walkways, and fences — the fastest way to make a property read new." },
-  { icon: LeafyGreen, title: "Seasonal Cleanup", description: "Spring and fall cleanups, leaf removal, and gutter cleaning." },
-  { icon: Scissors, title: "Recurring Maintenance", description: "Weekly and biweekly mowing routes that keep your refresh looking new. No contracts." },
+  { icon: Flower2, title: "Flower Bed Makeovers", description: "Weeds out, crisp edges, fresh mulch or pine straw." },
+  { icon: Fence, title: "Rock & Hardscape Beds", description: "Low-maintenance beds that stay clean all year." },
+  { icon: SprayCan, title: "Pressure Washing", description: "Driveways, sidewalks, walkways, patios." },
+  { icon: LeafyGreen, title: "Leaf & Property Cleanups", description: "Front and back, hauled or blown to the wood line." },
+  { icon: Droplets, title: "Exterior Window Washing", description: "Streak-free glass, inside and out." },
+  { icon: TreePine, title: "Landscape Design", description: "Custom garden design, planting plans, and full landscape installations." },
 ]
 
 export default async function CityPage({ params }: { params: Promise<{ city: string }> }) {
@@ -47,8 +49,8 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Lawn Care",
-    name: `Lawn Care in ${page.city}, GA`,
+    serviceType: "Landscaping",
+    name: `Property Transformations in ${page.city}, GA`,
     description: page.description,
     url: `https://${BUSINESS.domain}/lawn-care/${page.slug}`,
     areaServed: { "@type": "City", name: page.city, containedInPlace: { "@type": "State", name: "Georgia" } },
@@ -85,7 +87,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
         {/* Hero */}
         <section className="relative pt-32 pb-20 overflow-hidden bg-foreground">
           <div className="absolute inset-0 z-0">
-            <Image src={page.heroImage} alt={`Lawn care in ${page.city}, Georgia`} fill className="object-cover opacity-25" priority />
+            <Image src={page.heroImage} alt={`Property transformation in ${page.city}, Georgia`} fill className="object-cover opacity-25" priority />
           </div>
           <div className="relative z-10 container mx-auto px-4 text-center">
             <span className="inline-flex items-center gap-2 text-primary text-sm font-semibold uppercase tracking-wider mb-3">
@@ -102,7 +104,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 </a>
               </Button>
               <Button asChild size="lg" className="bg-primary-foreground text-foreground hover:bg-primary-foreground/90 text-base sm:text-lg px-8 py-6 transition-all hover:scale-105">
-                <a href={smsHref(`Hi, I'd like a free lawn care quote in ${page.city}. My address is ____.`)} className="inline-flex items-center gap-2">
+                <a href={smsHref(`Hi, I'd like a free estimate for a property refresh in ${page.city}. My address is ____.`)} className="inline-flex items-center gap-2">
                   <MessageSquare className="w-5 h-5" aria-hidden="true" />
                   Text for a Free Quote
                 </a>
@@ -130,7 +132,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 What we do in {page.city}
               </h2>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 max-w-4xl mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
               {cityServices.map((service) => (
                 <Card key={service.title} className="bg-card border-border hover:border-primary/40 transition-all duration-300 hover:shadow-md">
                   <CardContent className="p-6">
@@ -204,9 +206,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
             </div>
             <div className="max-w-3xl mx-auto mt-10 text-center">
               <p className="text-sm text-foreground bg-card border border-border rounded-xl px-6 py-4">
-                {springRush.refreshTiers.maintenanceNote}
+                {springRush.offer.bundle}
               </p>
-              <p className="text-xs text-muted-foreground mt-4">{springRush.refreshTiers.disclaimer}</p>
+              <p className="text-sm text-muted-foreground mt-4">{springRush.guarantee.text}</p>
             </div>
           </div>
         </section>
@@ -247,27 +249,29 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
           </div>
         </section>
 
-        {/* Reviews */}
-        <section className="py-14 sm:py-18 bg-background">
-          <div className="container mx-auto px-4 sm:px-6">
-            <div className="text-center mb-10">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground text-balance">
-                What your neighbors are saying
-              </h2>
+        {/* Reviews — hidden entirely until real reviews are added */}
+        {displayReviews.length > 0 && (
+          <section className="py-14 sm:py-18 bg-background">
+            <div className="container mx-auto px-4 sm:px-6">
+              <div className="text-center mb-10">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground text-balance">
+                  What your neighbors are saying
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
+                {displayReviews.map((review) => (
+                  <ReviewCard key={review.id} review={review} />
+                ))}
+              </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
-              {displayReviews.map((review) => (
-                <ReviewCard key={review.id} review={review} />
-              ))}
-            </div>
-          </div>
-        </section>
+          </section>
+        )}
 
         {/* Final CTA */}
         <section className="py-16 sm:py-20 bg-foreground">
           <div className="container mx-auto px-4 sm:px-6 text-center">
             <h2 className="text-3xl sm:text-4xl font-serif text-primary-foreground mb-4 text-balance">
-              Ready for a better lawn in {page.city}?
+              Ready for a better-looking property in {page.city}?
             </h2>
             <p className="text-primary-foreground/70 mb-8 max-w-lg mx-auto">
               Free estimates, fast replies, and no contracts. Call, text, or request a quote online — English or Spanish.
