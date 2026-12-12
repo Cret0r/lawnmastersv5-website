@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: BUSINESS.shortName,
     title: "Lawn Masters V5 — Property Transformations & Landscaping in Covington, GA",
     description:
-      "Overgrown to impressive, often in one day — bed makeovers, hardscape beds, pressure washing, and cleanups in Covington and Newton County, GA. Free estimates. Se Habla Español.",
+      "Overgrown to impressive — bed makeovers, hardscape beds, pressure washing, and cleanups in Covington and Newton County, GA. Free estimates. Se Habla Español.",
     url: `https://${BUSINESS.domain}`,
     locale: "en_US",
     images: [

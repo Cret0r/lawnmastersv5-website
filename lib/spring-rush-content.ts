@@ -19,7 +19,7 @@ export const springRush = {
 
   // — Hero (transformation-first)
   hero: {
-    headline: "From Overgrown to Impressive — Often in One Day",
+    headline: "From Overgrown to Impressive",
     subheadline:
       "Bed makeovers, rock and hardscape beds, pressure washing and full property cleanups. Get your property looking right this winter.",
     noContract: "Free on-site estimates · Walk-through guarantee · Se Habla Español",
@@ -55,14 +55,13 @@ export const springRush = {
   //   tier points to the free on-site estimate (owner rule, winter 2026).
   refreshTiers: {
     headline: "Property Refresh Packages",
-    subheadline:
-      "Every package is quoted free, in person, to your property — these are starting points, not flat rates.",
+    subheadline: "Every package is quoted free, in person, to fit your property.",
     tiers: [
       {
         name: "Curb Appeal Refresh",
         badge: "Front of House",
         price: "Free on-site estimate",
-        promise: "The front of your house looks new by dinner.",
+        promise: "A clean, sharp look for the front of your house.",
         features: [
           "Front beds weeded, edged & mulched",
           "Shrubs shaped",
@@ -74,7 +73,7 @@ export const springRush = {
         name: "Full Property Refresh",
         badge: "Most Popular",
         price: "Free on-site estimate",
-        promise: "Your whole property, back under control, in one day.",
+        promise: "Your whole property, back under control.",
         features: [
           "Full yard cleanup & haul-away",
           "Every bed weeded, edged & mulched",
@@ -87,7 +86,7 @@ export const springRush = {
         name: "Total Transformation",
         badge: "Overgrown & Pre-Sale",
         price: "Free on-site estimate",
-        promise: "Neglected to knockout — usually within 48 hours.",
+        promise: "From neglected to knockout.",
         features: [
           "Lot-level clearing & haul-away",
           "Beds rebuilt with fabric & fresh mulch",
@@ -107,7 +106,7 @@ export const springRush = {
   guarantee: {
     // The transformation guarantee — said BEFORE the price, always.
     intro: "Our promise to you:",
-    text: "When we finish, we walk the property with you. Anything you don't love, we fix on the spot — free.",
+    text: "When we finish, we walk the property with you and fix anything in the agreed work before we leave.",
   },
 
   // — Referral

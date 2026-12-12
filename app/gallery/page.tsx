@@ -4,7 +4,6 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { GalleryPortfolioGrid } from "@/components/gallery-portfolio-grid"
 import { getPublishedGalleryItems } from "@/lib/gallery"
-import Image from "next/image"
 import Link from "next/link"
 
 export const metadata: Metadata = {
@@ -38,14 +37,7 @@ export default async function ProjectsPage() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/backyard-transformation-complete.jpg"
-            alt="Our landscaping projects"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/60 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground to-background" />
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">

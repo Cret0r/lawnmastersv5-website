@@ -12,7 +12,6 @@ import {
   SprayCan,
   CheckCircle,
 } from "lucide-react"
-import Image from "next/image"
 import Link from "next/link"
 import { BUSINESS } from "@/lib/business-info"
 
@@ -81,8 +80,7 @@ export default function ServicesPage() {
     {
       icon: Droplets,
       title: "Exterior Window Washing",
-      description:
-        "Streak-free glass, inside and out — finish off a property refresh with windows that actually show it.",
+      description: "Streak-free exterior glass — finish off a property refresh with windows that actually show it.",
       features: [
         "Interior and exterior glass cleaning",
         "Screen and track cleaning",
@@ -127,13 +125,7 @@ export default function ServicesPage() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/landscape-design-garden-planting.jpg"
-            alt="Our landscaping services"
-            fill
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/60 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground to-background" />
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">

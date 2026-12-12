@@ -30,12 +30,11 @@ import {
   MapPinIcon,
   MessageCircleIcon,
 } from "lucide-react"
-import Image from "next/image"
 import Link from "next/link"
 
 export const metadata: Metadata = {
   title: "Property Transformations & Landscaping in Covington, GA — Lawn Masters V5",
-  description: `We transform overgrown, neglected properties in Covington & Conyers, GA — bed makeovers, hardscape beds, pressure washing, full property cleanups — often in one day. Free estimates, walk-through guarantee. Call ${BUSINESS.phoneDisplay}. Se Habla Español.`,
+  description: `We transform overgrown, neglected properties in Covington & Conyers, GA — bed makeovers, hardscape beds, pressure washing, full property cleanups. Free estimates, walk-through guarantee. Call ${BUSINESS.phoneDisplay}. Se Habla Español.`,
   alternates: { canonical: "/" },
 }
 
@@ -69,7 +68,7 @@ export default async function Home() {
     {
       icon: Droplets,
       title: "Exterior Window Washing",
-      description: "Streak-free glass, inside and out.",
+      description: "Streak-free exterior glass.",
     },
     {
       icon: TreePine,
@@ -95,7 +94,7 @@ export default async function Home() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/hero/hero-bg-desktop.jpg"
-              alt="Professional manicured lawn in Covington, Georgia"
+              alt="Home in Covington, Georgia"
               className="h-full w-full object-cover opacity-30"
               fetchPriority="high"
             />
@@ -104,17 +103,17 @@ export default async function Home() {
 
         <div className="relative z-10 container mx-auto px-4 sm:px-6 py-12 sm:py-16">
           <div className="max-w-2xl mx-auto text-center">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-primary-foreground mb-4 text-balance leading-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-primary-foreground mb-4 text-balance leading-tight drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)]">
               We Transform Properties in{" "}
-              <span className="text-primary">Covington & Conyers</span>
+              <span className="text-primary drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)]">Covington & Conyers</span>
             </h1>
-            <h2 className="text-xl sm:text-2xl md:text-3xl font-serif text-primary-foreground/90 mb-4 text-balance">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-serif text-primary-foreground/90 mb-4 text-balance drop-shadow-[0_2px_4px_rgba(0,0,0,0.7)]">
               {sr.hero.headline}
             </h2>
             <p className="text-base sm:text-lg text-primary-foreground/70 mb-2 max-w-xl mx-auto">
               {sr.hero.subheadline}
             </p>
-            <p className="text-sm text-primary/90 font-medium mb-8">
+            <p className="text-sm text-primary font-semibold mb-8 drop-shadow-[0_1px_4px_rgba(0,0,0,0.85)]">
               {sr.hero.noContract}
             </p>
 
@@ -185,7 +184,7 @@ export default async function Home() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto mb-10">
               {featured.map((item) => (
                 <GalleryItemCard
                   key={item.id}
@@ -197,6 +196,14 @@ export default async function Home() {
                   services={item.services}
                 />
               ))}
+            </div>
+
+            <div className="text-center">
+              <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent transition-all">
+                <Link href="/gallery" className="inline-flex items-center gap-2">
+                  View Full Gallery <ArrowRight className="w-4 h-4" />
+                </Link>
+              </Button>
             </div>
           </div>
         </section>
@@ -444,63 +451,19 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Portfolio */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-secondary">
-        <div className="container mx-auto px-4 sm:px-6">
-          <div className="text-center mb-12 sm:mb-16">
-            <span className="text-primary font-semibold text-sm uppercase tracking-wider">Portfolio</span>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-foreground mt-2 mb-4">
-              Our Gallery
-            </h2>
-            <p className="text-muted-foreground text-base sm:text-lg">See the transformations we have delivered.</p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-6xl mx-auto mb-10">
-            <div className="relative aspect-[4/3] sm:col-span-2 sm:row-span-2 rounded-xl overflow-hidden group">
-              <Image
-                src="/backyard-transformation-complete.jpg"
-                alt="Complete backyard transformation"
-                fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-foreground/80 via-foreground/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
-              <div className="absolute inset-0 flex flex-col justify-end p-5 sm:p-8">
-                <span className="text-primary text-xs font-semibold uppercase tracking-wider mb-2">Featured Project</span>
-                <p className="text-primary-foreground font-bold text-xl sm:text-2xl mb-1">Complete Backyard Transformation</p>
-                <p className="text-primary-foreground/70 text-sm">Landscape design, sod installation, and stone patio</p>
-              </div>
-            </div>
-
-            <div className="relative aspect-[4/3] rounded-xl overflow-hidden group">
-              <Image src="/hardscaping-stone-patio-walkway.jpg" alt="Stone patio and walkway" fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 to-transparent flex items-end">
-                <div className="p-4">
-                  <span className="text-primary text-xs font-semibold uppercase tracking-wider">Hardscaping</span>
-                  <p className="text-primary-foreground font-semibold text-sm sm:text-base">Custom Stone Patio</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="relative aspect-[4/3] sm:col-span-2 lg:col-span-1 rounded-xl overflow-hidden group">
-              <Image src="/landscape-design-garden-planting.jpg" alt="Garden planting design" fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 to-transparent flex items-end">
-                <div className="p-4">
-                  <span className="text-primary text-xs font-semibold uppercase tracking-wider">Garden Design</span>
-                  <p className="text-primary-foreground font-semibold text-sm sm:text-base">Perennial Garden Installation</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="text-center">
+      {/* Portfolio fallback — only shown when there's nothing featured above
+          (no stock photos; real work only comes from the admin gallery). */}
+      {featured.length === 0 && (
+        <section className="py-10 sm:py-12 bg-secondary">
+          <div className="container mx-auto px-4 sm:px-6 text-center">
             <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent transition-all">
               <Link href="/gallery" className="inline-flex items-center gap-2">
-                View Full Gallery <ArrowRight className="w-4 h-4" />
+                See Our Real Work <ArrowRight className="w-4 h-4" />
               </Link>
             </Button>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       </main>
       <Footer />

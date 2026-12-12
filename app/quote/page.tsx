@@ -3,7 +3,6 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { QuickLeadForm } from "@/components/quick-lead-form"
 import { MessageSquare, CalendarCheck, FileText, Sparkles } from "lucide-react"
-import Image from "next/image"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
@@ -34,7 +33,7 @@ const steps = [
   {
     icon: Sparkles,
     title: "We do the work, guaranteed",
-    text: "We schedule the job and walk the finished property with you. Anything you don't love, we fix on the spot — free.",
+    text: "We schedule the job and, when we finish, walk the property with you and fix anything in the agreed work before we leave.",
   },
 ]
 
@@ -63,14 +62,7 @@ export default function QuotePage() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/backyard-transformation-complete.jpg"
-            alt="Beautiful landscaped backyard"
-            fill
-            priority
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/60 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground to-background" />
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">

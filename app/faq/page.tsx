@@ -29,9 +29,9 @@ const faqs: { question: string; answer: string }[] = [
       "No. There are no contracts, and nothing to cancel — every job is quoted and booked on its own. We keep customers by showing up on time and doing clean work, not by locking anyone in.",
   },
   {
-    question: "How long does a property refresh take?",
+    question: "How many visits does a property refresh take?",
     answer:
-      "Most refreshes — bed makeovers, cleanups, pressure washing — are finished in a single visit, often the same day we start. Larger or more overgrown properties, or ones combining several services, can take a day or two. We give you a realistic timeline at the free on-site estimate, before any work begins.",
+      "Most refreshes — bed makeovers, cleanups, pressure washing — are finished in a single visit. Larger or more overgrown properties, or ones combining several services, can take more than one visit. We give you a realistic timeline at the free on-site estimate, before any work begins.",
   },
   {
     question: "What's included in a property refresh?",

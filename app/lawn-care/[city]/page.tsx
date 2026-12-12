@@ -34,7 +34,7 @@ const cityServices = [
   { icon: Fence, title: "Rock & Hardscape Beds", description: "Low-maintenance beds that stay clean all year." },
   { icon: SprayCan, title: "Pressure Washing", description: "Driveways, sidewalks, walkways, patios." },
   { icon: LeafyGreen, title: "Leaf & Property Cleanups", description: "Front and back, hauled or blown to the wood line." },
-  { icon: Droplets, title: "Exterior Window Washing", description: "Streak-free glass, inside and out." },
+  { icon: Droplets, title: "Exterior Window Washing", description: "Streak-free exterior glass." },
   { icon: TreePine, title: "Landscape Design", description: "Custom garden design, planting plans, and full landscape installations." },
 ]
 

@@ -38,10 +38,10 @@ export const cityPages: CityPage[] = [
     city: "Covington",
     title: "Property Refresh & Landscaping in Covington, GA | Lawn Masters V5",
     description:
-      "We transform overgrown properties in Covington, GA — bed makeovers, hardscape beds, pressure washing, full cleanups — often in one day. Free estimates — Se Habla Español.",
+      "We transform overgrown properties in Covington, GA — bed makeovers, hardscape beds, pressure washing, full cleanups. Free estimates — Se Habla Español.",
     h1: "Property Transformations in Covington, GA",
     intro:
-      "Lawn Masters V5 is based right here in Covington — when you call, you're talking to the owner who shows up and does the work. We take properties that have gotten away from people and make them look new, usually in one day.",
+      "Lawn Masters V5 is based right here in Covington — when you call, you're talking to the owner who shows up and does the work. We take properties that have gotten away from people and make them look new again.",
     localAngle:
       "Covington's older homes along the Hwy 278 corridor are our home turf. Georgia humidity is hard on driveways and siding here — mildew staining shows up fast — so most Covington refreshes pair the yard cleanup with a driveway pressure wash. One visit, and the whole property reads new from the street.",
     heroImage: "/hero-lawn-care-new.jpg",
@@ -78,7 +78,7 @@ export const cityPages: CityPage[] = [
       {
         question: "Can you fix an HOA violation notice in Conyers fast?",
         answer:
-          "Yes — HOA rescues are a specialty. We prioritize the cited items — overgrowth, beds, edging, debris — usually within days, and send you before-and-after photos to forward to the board so you have proof the violation is resolved.",
+          "Yes — HOA rescues are a specialty. We prioritize the cited items — overgrowth, beds, edging, debris — and send you before-and-after photos to forward to the board so you have proof the violation is resolved.",
       },
       {
         question: "How much does a property refresh cost in Conyers, GA?",
