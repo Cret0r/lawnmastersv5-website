@@ -10,7 +10,7 @@ export function SocialButtons() {
       <div className="flex flex-row gap-2">
         {/* WhatsApp - Top Left */}
         <a
-          href={whatsappHref("Hi, I'm interested in your lawn care services!")}
+          href={whatsappHref("Hi, I'm interested in your landscaping services!")}
           target="_blank"
           rel="noopener noreferrer"
           className="group w-[70px] h-[70px] bg-white rounded-[70px_5px_5px_5px] shadow-md transition-all duration-200 ease-in-out hover:scale-110 hover:bg-[#25D366] flex items-center justify-center"
@@ -63,7 +63,7 @@ export function SocialButtons() {
 
         {/* Text Message - Bottom Right */}
         <a
-          href={smsHref("Hi, I'm interested in your lawn care services. My address is ____.")}
+          href={smsHref("Hi, I'm interested in your landscaping services. My address is ____.")}
           className="group w-[70px] h-[70px] bg-white rounded-[5px_5px_70px_5px] shadow-md transition-all duration-200 ease-in-out hover:scale-110 hover:bg-primary flex items-center justify-center"
           aria-label="Text us now"
         >

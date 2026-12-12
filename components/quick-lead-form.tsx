@@ -20,7 +20,7 @@ import { BUSINESS } from "@/lib/business-info"
 // One-tap options for the conversational flow. Deliberately short — every
 // extra choice or field costs leads.
 const quickServices = [
-  { label: "Lawn Mowing", icon: Leaf },
+  { label: "Bed Makeover", icon: Leaf },
   { label: "Pressure Washing", icon: SprayCan },
   { label: "Landscaping / Cleanup", icon: Flower2 },
   { label: "Tree & Shrub Care", icon: Trees },

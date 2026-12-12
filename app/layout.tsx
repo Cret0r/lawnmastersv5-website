@@ -12,15 +12,15 @@ const _dmSerif = DM_Serif_Display({ weight: "400", subsets: ["latin"], variable:
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://${BUSINESS.domain}`),
-  title: "Lawn Masters V5 — Property Transformations & Lawn Care in Covington, GA",
+  title: "Lawn Masters V5 — Property Transformations & Landscaping in Covington, GA",
   description:
-    "We transform overgrown, neglected properties in Covington, Conyers, and Newton County, GA — cleanups, mulch, pressure washing, shrub care, and recurring maintenance. Free estimates. Se Habla Espanol.",
+    "We transform overgrown, neglected properties in Covington, Conyers, and Newton County, GA — bed makeovers, hardscape beds, pressure washing, and full property cleanups. Free estimates. Se Habla Espanol.",
   openGraph: {
     type: "website",
     siteName: BUSINESS.shortName,
-    title: "Lawn Masters V5 — Property Transformations & Lawn Care in Covington, GA",
+    title: "Lawn Masters V5 — Property Transformations & Landscaping in Covington, GA",
     description:
-      "Overgrown to impressive, often in one day — cleanups, mulch, pressure washing, and shrub care in Covington and Newton County, GA. Free estimates. Se Habla Español.",
+      "Overgrown to impressive — bed makeovers, hardscape beds, pressure washing, and cleanups in Covington and Newton County, GA. Free estimates. Se Habla Español.",
     url: `https://${BUSINESS.domain}`,
     locale: "en_US",
     images: [
@@ -28,15 +28,15 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Lawn Masters V5 — lawn care and landscaping in Covington, GA",
+        alt: "Lawn Masters V5 — landscaping and property transformations in Covington, GA",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lawn Masters V5 — Lawn Care & Landscaping in Covington, GA",
+    title: "Lawn Masters V5 — Landscaping & Property Transformations in Covington, GA",
     description:
-      "Professional lawn care, landscaping, and pressure washing in Covington and Newton County, GA. Free estimates. Se Habla Español.",
+      "Professional landscaping, hardscaping, and pressure washing in Covington and Newton County, GA. Free estimates. Se Habla Español.",
     images: ["/og-image.jpg"],
   },
   generator: "v0.app",
@@ -60,7 +60,7 @@ const jsonLd = {
   logo: `https://${BUSINESS.domain}/logo-color.png`,
   name: BUSINESS.shortName,
   description:
-    "Property transformation and lawn care company: full-yard cleanups, mulch and bed refreshes, pressure washing, tree and shrub care, landscape design, hardscaping, irrigation, and recurring maintenance.",
+    "Property transformation and landscaping company: flower bed makeovers, rock and hardscape beds, pressure washing, property cleanups, exterior window washing, and landscape design.",
   url: `https://${BUSINESS.domain}`,
   telephone: BUSINESS.phoneE164,
   email: BUSINESS.email,
@@ -89,15 +89,13 @@ const jsonLd = {
     },
   ],
   serviceType: [
-    "Lawn Care",
-    "Landscape Design",
-    "Hardscaping",
-    "Tree & Shrub Care",
-    "Irrigation & Drainage",
+    "Flower Bed Makeovers",
+    "Rock & Hardscape Beds",
     "Pressure Washing",
-    "Seasonal Cleanup",
+    "Leaf & Property Cleanups",
+    "Exterior Window Washing",
+    "Landscape Design",
   ],
-  priceRange: "$349+",
   sameAs: [BUSINESS.instagramUrl, BUSINESS.facebookUrl],
   // Founder markup (E-E-A-T) — first name only, by owner instruction.
   founder: {

@@ -3,13 +3,12 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { QuickLeadForm } from "@/components/quick-lead-form"
 import { MessageSquare, CalendarCheck, FileText, Sparkles } from "lucide-react"
-import Image from "next/image"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
-  title: "Free Estimate — Lawn Care & Cleanups | Covington, GA",
+  title: "Free Estimate — Landscaping & Cleanups | Covington, GA",
   description:
-    "Get a free lawn care estimate in Covington, GA in two taps: pick a service, leave your number, and we text your quote — usually within the hour. No obligation.",
+    "Get a free property-refresh estimate in Covington, GA in two taps: pick a service, leave your number, and we text your quote — usually within the hour. No obligation.",
   alternates: { canonical: "/quote" },
 }
 
@@ -34,16 +33,16 @@ const steps = [
   {
     icon: Sparkles,
     title: "We do the work, guaranteed",
-    text: "We schedule the job and walk the finished property with you. Anything you don't love, we fix on the spot — free.",
+    text: "We schedule the job and, when we finish, walk the property with you and fix anything in the agreed work before we leave.",
   },
 ]
 
 const howToJsonLd = {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  name: "How to get a free lawn care estimate from Lawn Masters V5",
+  name: "How to get a free property-refresh estimate from Lawn Masters V5",
   description:
-    "Getting a free, no-obligation lawn care or property cleanup estimate in Covington, GA takes about 10 seconds to start.",
+    "Getting a free, no-obligation landscaping or property cleanup estimate in Covington, GA takes about 10 seconds to start.",
   totalTime: "P1D",
   step: steps.map((s, i) => ({
     "@type": "HowToStep",
@@ -63,14 +62,7 @@ export default function QuotePage() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/backyard-transformation-complete.jpg"
-            alt="Beautiful landscaped backyard"
-            fill
-            priority
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/60 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground to-background" />
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">

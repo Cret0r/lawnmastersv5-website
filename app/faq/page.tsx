@@ -7,9 +7,9 @@ import Link from "next/link"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
-  title: "Lawn Care FAQ — Covington, GA | Lawn Masters V5",
+  title: "Landscaping FAQ — Covington, GA | Lawn Masters V5",
   description:
-    "Straight answers about lawn care in Covington, GA: pricing, mowing frequency, contracts, property refreshes, weather delays, guarantees, and Spanish-language service.",
+    "Straight answers about landscaping and property refreshes in Covington, GA: pricing, scheduling, weather delays, guarantees, and Spanish-language service.",
   alternates: { canonical: "/faq" },
 }
 
@@ -19,19 +19,19 @@ export const metadata: Metadata = {
 // point to the free on-site estimate instead. Do not add prices back.
 const faqs: { question: string; answer: string }[] = [
   {
-    question: "How much does lawn care cost in Covington, GA?",
+    question: "How much does a property refresh cost in Covington, GA?",
     answer:
       "It depends on your property — lot size, condition, and what needs doing drive the number, so we don't quote flat rates sight-unseen. Every estimate is free: we look at the property in person, then text you an exact written quote with no obligation. Most quotes go out the same day.",
   },
   {
-    question: "Do you require contracts for lawn service?",
+    question: "Do you require contracts?",
     answer:
-      "No. There are no contracts and you can cancel anytime. We keep customers by showing up on time and doing clean work — not by locking anyone in. And if we ever miss a scheduled service without notice, your next cut is 100% free.",
+      "No. There are no contracts, and nothing to cancel — every job is quoted and booked on its own. We keep customers by showing up on time and doing clean work, not by locking anyone in.",
   },
   {
-    question: "How often should I mow my lawn in a Georgia summer?",
+    question: "How many visits does a property refresh take?",
     answer:
-      "Weekly. Bermuda and Zoysia — the most common grasses in Newton County — grow fast in Georgia's hot, humid summers, and cutting more than a third of the blade at once stresses the lawn. Weekly mowing from April through October keeps it healthy; spring and fall usually need every one to two weeks.",
+      "Most refreshes — bed makeovers, cleanups, pressure washing — are finished in a single visit. Larger or more overgrown properties, or ones combining several services, can take more than one visit. We give you a realistic timeline at the free on-site estimate, before any work begins.",
   },
   {
     question: "What's included in a property refresh?",
@@ -41,12 +41,12 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "What happens if it rains on my scheduled service day?",
     answer:
-      "We reschedule to the next available day and let you know. Mowing wet grass damages the lawn and leaves ruts, so we don't cut in the rain. Weather delays don't count as missed services — your account stays active and your schedule picks back up as soon as conditions allow.",
+      "We reschedule to the next available day and let you know. Pressure washing and bed work in the rain does more harm than good, so we wait for a dry window. A weather delay never affects your quote or your place in line — we just move the date.",
   },
   {
     question: "What if I'm not happy with the work?",
     answer:
-      "Tell us on the spot — we walk every finished job with you. Anything you don't love, we fix immediately at no charge, no questions asked. And if we ever miss a scheduled service without notifying you, your next cut is completely free. Your property looks right or we make it right.",
+      "Tell us on the spot — we walk every finished job with you, and anything you don't love, we fix immediately at no charge, no questions asked. Your property looks right before we leave, or we make it right.",
   },
   {
     question: "What areas do you serve?",
@@ -64,9 +64,9 @@ const faqs: { question: string; answer: string }[] = [
       "Sí — hablamos español. You can call, text, or do the entire estimate in Spanish; there's no translator in the middle and nothing gets lost. Llámenos o envíe un mensaje de texto al (407) 600-0301 y le atendemos en español, con presupuestos gratis y sin compromiso.",
   },
   {
-    question: "My lawn is really overgrown — can you still mow it?",
+    question: "My property is really overgrown — can you still help?",
     answer:
-      "Yes — overgrown yards are our specialty. Very tall grass may need multiple passes or a cleanup-level first visit, so the first cut can cost more than a regular one. After that reset, normal plan pricing applies. Send us a photo by text and we'll quote it accurately the first time.",
+      "Yes — overgrown properties are our specialty. A property that's gotten away from you usually needs a bigger first-visit cleanup to reset it, so that first visit can cost more than a typical refresh. Send us a photo by text and we'll quote it accurately the first time.",
   },
   {
     question: "When should I pressure wash a driveway in Georgia?",
@@ -76,7 +76,7 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "How does the referral program work?",
     answer:
-      "Send us a neighbor and you both get money off — a credit toward your next service for you, and a discount on their first service for them. It applies after their first paid service is completed, once per unique referral. Just text us their name; no forms, no limit.",
+      "Send us a friend and get $50 once their job is done and paid, on jobs of $150 or more. Just text us their name; no forms, no limit.",
   },
 ]
 
@@ -102,7 +102,7 @@ export default function FaqPage() {
         <div className="absolute inset-0 z-0">
           <Image
             src="/tree-shrub-care-pruning.jpg"
-            alt="Lawn care questions answered"
+            alt="Landscaping questions answered"
             fill
             priority
             className="object-cover"
@@ -118,7 +118,7 @@ export default function FaqPage() {
             Frequently Asked Questions
           </h1>
           <p className="text-lg text-primary-foreground/80 max-w-3xl mx-auto text-balance leading-relaxed">
-            Pricing, scheduling, guarantees, and how lawn care actually works in Newton County, Georgia.
+            Pricing, scheduling, guarantees, and how property refreshes actually work in Newton County, Georgia.
           </p>
         </div>
       </section>

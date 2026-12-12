@@ -18,10 +18,15 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        // Old campaign URL — kept alive for any ad/QR links printed before the
-        // Summer Refresh 2026 campaign. Do not remove while those may circulate.
+        // Old campaign URLs — kept alive for any ad/QR links printed before
+        // the winter 2026 campaign. Both retired campaigns now point home.
         source: "/spring-rush",
-        destination: "/summer",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/summer",
+        destination: "/",
         permanent: true,
       },
     ]

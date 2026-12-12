@@ -9,9 +9,9 @@ import Link from "next/link"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
-  title: "About Lawn Masters V5 — Local Lawn Care in Covington, GA",
+  title: "About Lawn Masters V5 — Local Landscaping in Covington, GA",
   description:
-    "Locally owned and operated lawn care company serving Covington, GA and surrounding areas. Reliable, affordable, and bilingual. Learn more about Lawn Masters V5.",
+    "Locally owned and operated landscaping company serving Covington, GA and surrounding areas. Reliable, affordable, and bilingual. Learn more about Lawn Masters V5.",
   alternates: { canonical: "/about" },
 }
 
@@ -20,7 +20,7 @@ export default function AboutPage() {
     {
       icon: Award,
       title: "Quality Work",
-      description: "Every lawn and property we service is treated with care and attention to detail. Clean edges, proper mowing, and thorough cleanup are part of every visit.",
+      description: "Every property we work on is treated with care and attention to detail. Clean edges, careful work, and thorough cleanup are part of every visit.",
     },
     {
       icon: Users,
@@ -62,7 +62,7 @@ export default function AboutPage() {
             About Lawn Masters V5
           </h1>
           <p className="text-lg text-primary-foreground/80 max-w-3xl mx-auto text-balance leading-relaxed">
-            Local lawn care and exterior cleaning services for homeowners in Covington and Conyers.
+            Local landscaping and property transformation services for homeowners in Covington and Conyers.
           </p>
         </div>
       </section>
@@ -76,19 +76,19 @@ export default function AboutPage() {
                 <h2 className="text-2xl sm:text-3xl font-serif text-foreground mb-6">Our Story</h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    Lawn Masters V5 started with a simple goal: provide reliable, high-quality lawn care that homeowners can count on.
+                    Lawn Masters V5 started with a simple goal: provide reliable, high-quality property care that homeowners can count on.
                   </p>
                   <p>
-                    The business was built in Florida, where a small mowing operation grew job by job into a trusted local service. In 2026 we relocated to Covington, Georgia, and we&apos;re earning that same trust here in Newton County — one property at a time.
+                    The business was built in Florida, where a small property-care operation grew job by job into a trusted local service. In 2026 we relocated to Covington, Georgia, and we&apos;re earning that same trust here in Newton County — one property at a time.
                   </p>
                   <p>
-                    Lawn Masters V5 is owner-operated by Angel: the person who quotes your property is the person who shows up and does the work. With 3+ years of hands-on experience in lawn and property care, we understand what it takes to keep a yard looking its best through every season.
+                    Lawn Masters V5 is owner-operated by Angel: the person who quotes your property is the person who shows up and does the work. With 3+ years of hands-on experience in landscaping and property care, we understand what it takes to keep a property looking its best through every season.
                   </p>
                   <p>
-                    From routine mowing and edging to driveway pressure washing and exterior cleaning, every job is completed with the same focus on detail, reliability, and customer satisfaction.
+                    From bed makeovers and hardscape beds to driveway pressure washing and exterior cleaning, every job is completed with the same focus on detail, reliability, and customer satisfaction.
                   </p>
                   <p>
-                    We believe your lawn should be something you&apos;re proud of every time you pull into your driveway.
+                    We believe your property should be something you&apos;re proud of every time you pull into your driveway.
                   </p>
                 </div>
               </CardContent>
@@ -131,9 +131,9 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-2 gap-6">
               <Card className="bg-card border-border hover:shadow-md transition-shadow">
                 <CardContent className="p-6">
-                  <h3 className="text-lg font-semibold text-foreground mb-3">Reliable Lawn Service</h3>
+                  <h3 className="text-lg font-semibold text-foreground mb-3">Reliable Property Care</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Consistent mowing schedules, clean edging, and dependable service you can trust.
+                    Consistent scheduling, clean and careful work, and dependable service you can trust.
                   </p>
                 </CardContent>
               </Card>
@@ -173,7 +173,7 @@ export default function AboutPage() {
             Ready to get started?
           </h2>
           <p className="text-lg text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
-            Contact us or request a free estimate for your lawn care project.
+            Contact us or request a free estimate for your property.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button

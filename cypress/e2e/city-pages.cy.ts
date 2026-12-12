@@ -10,7 +10,7 @@ describe("City Landing Pages", () => {
   for (const city of cities) {
     it(`loads /lawn-care/${city.slug} with the right heading`, () => {
       cy.visit(`/lawn-care/${city.slug}`)
-      cy.get("h1").should("contain.text", `Lawn Care in ${city.name}, GA`)
+      cy.get("h1").should("contain.text", `Property Transformations in ${city.name}, GA`)
       cy.get('script[type="application/ld+json"]').should("exist")
     })
   }

@@ -13,11 +13,11 @@ describe("Homepage", () => {
     cy.contains("From Overgrown to Impressive").should("be.visible")
   })
 
-  it("shows the refresh tiers with maintenance demoted below", () => {
+  it("shows the refresh tiers with the winter offer below", () => {
     cy.contains("Full Property Refresh").should("exist")
     cy.contains("Curb Appeal Refresh").should("exist")
     cy.contains("Total Transformation").should("exist")
-    cy.contains("Recurring maintenance routes are available after your refresh").should("exist")
+    cy.contains("Winter bundle: book any 2 services, get 10% off").should("exist")
   })
 
   it("has a Call Now button", () => {

@@ -15,17 +15,17 @@ describe("Contact Page — Quick Lead Flow", () => {
   it("asks the service question first", () => {
     cy.contains("Step 1 of 2").should("be.visible")
     cy.contains("What do you need done?").should("be.visible")
-    cy.contains("button", "Lawn Mowing").should("be.visible")
+    cy.contains("button", "Bed Makeover").should("be.visible")
     cy.contains("button", "Pressure Washing").should("be.visible")
   })
 
   it("advances to the phone step after picking a service", () => {
-    cy.contains("button", "Lawn Mowing").click()
+    cy.contains("button", "Bed Makeover").click()
     cy.contains("Step 2 of 2").should("be.visible")
     cy.contains("best number to text your quote").should("be.visible")
     cy.get('input[name="phone"]').should("be.visible")
     // The chosen service is shown as a chip
-    cy.contains("Lawn Mowing").should("be.visible")
+    cy.contains("Bed Makeover").should("be.visible")
   })
 
   it("can go back to change the service", () => {
@@ -36,7 +36,7 @@ describe("Contact Page — Quick Lead Flow", () => {
   })
 
   it("submits the flow and shows a response", () => {
-    cy.contains("button", "Lawn Mowing").click()
+    cy.contains("button", "Bed Makeover").click()
     cy.get('input[name="phone"]').type("(404) 555-0142")
     cy.get('button[type="submit"]').click()
     // Accept success, infrastructure error (no env), or rate limit

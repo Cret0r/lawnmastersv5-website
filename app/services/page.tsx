@@ -4,7 +4,6 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import {
-  Scissors,
   Flower2,
   TreePine,
   Fence,
@@ -13,96 +12,43 @@ import {
   SprayCan,
   CheckCircle,
 } from "lucide-react"
-import Image from "next/image"
 import Link from "next/link"
 import { BUSINESS } from "@/lib/business-info"
 
 export const metadata: Metadata = {
   // Kept under 60 chars so it doesn't truncate in search results
-  title: "Lawn Care, Landscaping & Pressure Washing | Covington GA",
+  title: "Landscaping, Pressure Washing & Property Transformations | Covington GA",
   description:
-    "Professional lawn mowing, pressure washing, and landscaping in Covington, GA. Serving Newton County and surrounding areas. Free estimates available.",
+    "Flower bed makeovers, rock and hardscape beds, pressure washing, property cleanups, and landscape design in Covington, GA. Serving Newton County. Free estimates available.",
   alternates: { canonical: "/services" },
 }
 
 export default function ServicesPage() {
   const services = [
     {
-      icon: Scissors,
-      title: "Lawn Care & Mowing",
-      description:
-        "Keep your lawn looking its best with our professional lawn care services. We provide regular mowing, edging, and trimming to maintain a lush, healthy lawn throughout the growing season.",
-      features: [
-        "Weekly or bi-weekly mowing schedules",
-        "Precision edging along walkways and beds",
-        "String trimming for hard-to-reach areas",
-        "Fertilization and weed control programs",
-        "Aeration and overseeding services",
-      ],
-    },
-    {
       icon: Flower2,
-      title: "Landscape Design & Installation",
+      title: "Flower Bed Makeovers",
       description:
-        "Transform your property with custom landscape designs that reflect your style and enhance your home's curb appeal. From concept to completion, we handle every detail.",
+        "Weeds out, crisp edges, fresh mulch or pine straw — bring tired, overgrown beds back to a clean, defined look.",
       features: [
-        "Custom design consultations",
-        "Bed layout and border design",
+        "Weeding and bed edging",
+        "Fresh mulch or pine straw",
+        "Shrub pruning and shaping",
+        "Border and layout cleanup",
         "Plant selection for your climate zone",
-        "Complete garden bed installation",
-        "Mulching and soil amendment",
-      ],
-    },
-    {
-      icon: TreePine,
-      title: "Tree & Shrub Care",
-      description:
-        "Healthy trees and shrubs are the backbone of any great landscape. We provide hands-on trimming, shaping, and care to keep your plants thriving and looking their best.",
-      features: [
-        "Professional pruning and shaping",
-        "Tree and stump removal",
-        "Disease and pest treatment",
-        "New tree and shrub planting",
-        "Hedge trimming and maintenance",
       ],
     },
     {
       icon: Fence,
-      title: "Hardscaping",
+      title: "Rock & Hardscape Beds",
       description:
-        "Create stunning outdoor living spaces with our hardscaping services. We design and build durable patios, walkways, and retaining walls that add value and beauty to your property.",
+        "Low-maintenance rock and hardscape beds that stay clean all year, plus patios, walkways, and retaining walls built to last.",
       features: [
+        "Rock and gravel bed conversions",
         "Custom patio design and construction",
         "Natural stone and paver walkways",
         "Retaining walls and garden borders",
         "Outdoor fire pits and seating areas",
-        "Decorative stone and gravel features",
-      ],
-    },
-    {
-      icon: Droplets,
-      title: "Irrigation & Drainage",
-      description:
-        "Efficient water management is essential for a healthy landscape. We install and maintain irrigation systems that save water while keeping your lawn and gardens thriving.",
-      features: [
-        "Sprinkler system design and installation",
-        "Drip irrigation for garden beds",
-        "Smart controller programming",
-        "Drainage solutions for problem areas",
-        "System winterization and spring startup",
-      ],
-    },
-    {
-      icon: LeafyGreen,
-      title: "Seasonal Cleanup",
-      description:
-        "Keep your property looking great all year long with our seasonal cleanup services. We handle the heavy lifting so you can enjoy your outdoor space without the work.",
-      features: [
-        "Spring cleanup and bed preparation",
-        "Fall leaf removal and disposal",
-        "Garden bed cut-back and cleanup",
-        "Gutter cleaning and debris removal",
-        "Winter preparation and protection",
       ],
     },
     {
@@ -116,6 +62,43 @@ export default function ServicesPage() {
         "Building exterior and siding wash",
         "Fence and retaining wall cleaning",
         "Pre-paint surface preparation",
+      ],
+    },
+    {
+      icon: LeafyGreen,
+      title: "Leaf & Property Cleanups",
+      description:
+        "Front and back, hauled or blown to the wood line — full-property cleanups that handle the heavy lifting for you.",
+      features: [
+        "Leaf removal and disposal",
+        "Full-yard cleanup and haul-away",
+        "Garden bed cut-back",
+        "Overgrowth reset for neglected properties",
+        "Winter preparation",
+      ],
+    },
+    {
+      icon: Droplets,
+      title: "Exterior Window Washing",
+      description: "Streak-free exterior glass — finish off a property refresh with windows that actually show it.",
+      features: [
+        "Interior and exterior glass cleaning",
+        "Screen and track cleaning",
+        "Hard-water spot removal",
+        "Second-story and hard-to-reach windows",
+      ],
+    },
+    {
+      icon: TreePine,
+      title: "Landscape Design & Installation",
+      description:
+        "Transform your property with custom landscape designs that reflect your style and enhance your home's curb appeal. From concept to completion, we handle every detail.",
+      features: [
+        "Custom design consultations",
+        "Bed layout and border design",
+        "Complete garden bed installation",
+        "Mulching and soil amendment",
+        "Full landscape installations",
       ],
     },
   ]
@@ -142,20 +125,14 @@ export default function ServicesPage() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <Image
-            src="/landscape-design-garden-planting.jpg"
-            alt="Our landscaping services"
-            fill
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-foreground/70 via-foreground/60 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-foreground to-background" />
         </div>
 
         <div className="relative z-10 container mx-auto px-4 text-center">
           <span className="text-primary text-sm font-semibold uppercase tracking-wider mb-3 inline-block">What We Offer</span>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif text-primary-foreground mb-6 text-balance">Our Services</h1>
           <p className="text-lg text-primary-foreground/80 max-w-3xl mx-auto text-balance leading-relaxed">
-            From routine lawn maintenance to exterior cleaning and property upkeep, Lawn Masters V5 serves Covington, GA and Newton County with 3+ years of hands-on experience.
+            From bed makeovers to pressure washing and full property cleanups, Lawn Masters V5 serves Covington, GA and Newton County with 3+ years of hands-on experience.
           </p>
         </div>
       </section>
