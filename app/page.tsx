@@ -7,7 +7,7 @@ import { AnnouncementBar } from "@/components/announcement-bar"
 import { GalleryItemCard } from "@/components/gallery-item-card"
 import { ReviewCard } from "@/components/review-card"
 import { springRush } from "@/lib/spring-rush-content"
-import { reviews, googleReviewLink } from "@/lib/reviews-data"
+import { reviews, googleReviewLink, leaveReviewLink } from "@/lib/reviews-data"
 import { BUSINESS } from "@/lib/business-info"
 import { getFeaturedGalleryItems } from "@/lib/gallery"
 import {
@@ -216,13 +216,10 @@ export default async function Home() {
         <section className="py-14 sm:py-18 bg-secondary">
           <div className="container mx-auto px-4 sm:px-6">
             <div className="text-center mb-10 sm:mb-14">
-              <span className="text-primary font-semibold text-sm uppercase tracking-wider">Testimonials</span>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground mt-2 mb-3 text-balance">
-                What Your Neighbors Are Saying
+              <span className="text-primary font-semibold text-sm uppercase tracking-wider">5.0 on Google</span>
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground mt-2 text-balance">
+                Reviews from Google
               </h2>
-              <p className="text-muted-foreground text-base sm:text-lg max-w-2xl mx-auto">
-                Real reviews from homeowners in Covington and Conyers.
-              </p>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto mb-10">
@@ -231,11 +228,12 @@ export default async function Home() {
               ))}
             </div>
 
-            <div className="text-center">
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button
                 asChild
                 size="lg"
-                className="bg-primary hover:bg-primary/90 text-primary-foreground text-base px-8 py-6 transition-all hover:scale-105"
+                variant="outline"
+                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent text-base px-8 py-6 transition-all"
               >
                 <a
                   href={googleReviewLink}
@@ -244,12 +242,24 @@ export default async function Home() {
                   className="inline-flex items-center gap-2"
                 >
                   <Star className="w-5 h-5" />
-                  Leave Us a Google Review
+                  Read our Google reviews
                 </a>
               </Button>
-              <p className="text-sm text-muted-foreground mt-4">
-                Your feedback helps local businesses grow.
-              </p>
+              <Button
+                asChild
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground text-base px-8 py-6 transition-all hover:scale-105"
+              >
+                <a
+                  href={leaveReviewLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2"
+                >
+                  <Star className="w-5 h-5" />
+                  Leave us a review
+                </a>
+              </Button>
             </div>
           </div>
         </section>
