@@ -2,6 +2,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { SocialButtons } from "./social-buttons"
 import { BUSINESS } from "@/lib/business-info"
+import { leaveReviewLink } from "@/lib/reviews-data"
 
 export function Footer() {
   return (
@@ -108,6 +109,16 @@ export function Footer() {
               <p>
                 <a href={BUSINESS.mailtoHref} className="hover:text-primary transition-colors">
                   {BUSINESS.email}
+                </a>
+              </p>
+              <p>
+                <a
+                  href={leaveReviewLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-primary transition-colors"
+                >
+                  Review us on Google
                 </a>
               </p>
             </div>

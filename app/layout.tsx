@@ -40,6 +40,9 @@ export const metadata: Metadata = {
     images: ["/og-image.jpg"],
   },
   generator: "v0.app",
+  verification: {
+    google: "EGt65zHZ57dWoGTZ0ePrZvaDIGdszEB5oj75mRWHFww",
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

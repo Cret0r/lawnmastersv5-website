@@ -95,6 +95,7 @@
 ### Placeholder reviews stay until real ones exist; AggregateRating schema blocked
 **Decision:** The 3 generic reviews remain (better than an empty section) but AggregateRating/star schema must NOT be added until real reviews replace them.
 **Why:** Schema markup on fabricated reviews risks a Google manual action against the whole domain. Reviews are also the gating item for Local Services Ads.
+**Update (session reviews-dec14, 12/14/2026):** The placeholders (already emptied during the winter 2026 rebrand) are now replaced with the site's first 4 real Google reviews in `lib/reviews-data.ts`. AggregateRating/star schema stays blocked by explicit owner instruction even with real reviews now live — revisit only if the owner asks. Reviewer names/locations are intentionally never rendered (owner rule); cards show stars + text + a generic "Google review" label only, and no review count is shown anywhere.
 
 ### Cypress suite designed around the rate limiter
 **Decision:** Exactly 2 real form submissions per suite run; all validation tests are client-side (`:invalid` assertions).

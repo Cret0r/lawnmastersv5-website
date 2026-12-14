@@ -8,10 +8,10 @@ import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { ReviewCard } from "@/components/review-card"
 import { springRush } from "@/lib/spring-rush-content"
-import { reviews } from "@/lib/reviews-data"
+import { reviews, googleReviewLink, leaveReviewLink } from "@/lib/reviews-data"
 import { BUSINESS, smsHref } from "@/lib/business-info"
 import { cityPages, getCityPage } from "@/lib/city-pages"
-import { Phone, MessageSquare, CheckCircle, MapPin, Flower2, Fence, SprayCan, LeafyGreen, Droplets, TreePine } from "lucide-react"
+import { Phone, MessageSquare, CheckCircle, MapPin, Flower2, Fence, SprayCan, LeafyGreen, Droplets, TreePine, Star } from "lucide-react"
 
 export function generateStaticParams() {
   return cityPages.map((c) => ({ city: c.slug }))
@@ -43,7 +43,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
   const page = getCityPage(city)
   if (!page) notFound()
 
-  const cityReviews = reviews.filter((r) => r.location.startsWith(page.city))
+  const cityReviews = reviews.filter((r) => r.location?.startsWith(page.city))
   const displayReviews = cityReviews.length > 0 ? cityReviews : reviews
 
   const jsonLd = {
@@ -254,14 +254,34 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
           <section className="py-14 sm:py-18 bg-background">
             <div className="container mx-auto px-4 sm:px-6">
               <div className="text-center mb-10">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground text-balance">
-                  What your neighbors are saying
+                <span className="text-primary font-semibold text-sm uppercase tracking-wider">5.0 on Google</span>
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif text-foreground mt-2 text-balance">
+                  Reviews from Google
                 </h2>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto mb-10">
                 {displayReviews.map((review) => (
                   <ReviewCard key={review.id} review={review} />
                 ))}
+              </div>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center">
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent transition-all"
+                >
+                  <a href={googleReviewLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
+                    <Star className="w-5 h-5" />
+                    Read our Google reviews
+                  </a>
+                </Button>
+                <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground transition-all hover:scale-105">
+                  <a href={leaveReviewLink} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2">
+                    <Star className="w-5 h-5" />
+                    Leave us a review
+                  </a>
+                </Button>
               </div>
             </div>
           </section>

@@ -29,10 +29,8 @@ export function ReviewCard({ review }: ReviewCardProps) {
           &ldquo;{review.text}&rdquo;
         </p>
 
-        {/* Customer Info */}
-        <p className="text-sm text-muted-foreground">
-          — {review.customerName}, {review.location}
-        </p>
+        {/* No reviewer name/location shown — owner rule */}
+        <p className="text-sm text-muted-foreground">— Google review</p>
       </CardContent>
     </Card>
   )
