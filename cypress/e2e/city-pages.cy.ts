@@ -5,6 +5,9 @@ describe("City Landing Pages", () => {
     { slug: "covington", name: "Covington" },
     { slug: "conyers", name: "Conyers" },
     { slug: "oxford", name: "Oxford" },
+    { slug: "porterdale", name: "Porterdale" },
+    { slug: "social-circle", name: "Social Circle" },
+    { slug: "monroe", name: "Monroe" },
   ]
 
   for (const city of cities) {

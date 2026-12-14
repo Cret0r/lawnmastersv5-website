@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next"
 import { BUSINESS } from "@/lib/business-info"
 import { cityPages } from "@/lib/city-pages"
+import { servicePages } from "@/lib/service-pages"
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = `https://${BUSINESS.domain}`
@@ -22,5 +23,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly",
   }))
 
-  return [...staticRoutes, ...cityRoutes]
+  const serviceRoutes: MetadataRoute.Sitemap = servicePages.map((s) => ({
+    url: `${base}/services/${s.slug}`,
+    priority: 0.8,
+    changeFrequency: "monthly",
+  }))
+
+  return [...staticRoutes, ...serviceRoutes, ...cityRoutes]
 }

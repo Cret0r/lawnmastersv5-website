@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import Image from "next/image"
 import { Menu, X } from "lucide-react"
+import { leaveReviewLink } from "@/lib/reviews-data"
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -76,6 +77,14 @@ export function Navigation() {
             >
               Contact
             </Link>
+            <a
+              href={leaveReviewLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`transition-colors ${isScrolled ? "text-muted-foreground hover:text-foreground" : "text-primary-foreground/80 hover:text-primary-foreground"}`}
+            >
+              Write a Review
+            </a>
           </div>
 
           <div className="flex items-center gap-3">
@@ -150,6 +159,15 @@ export function Navigation() {
           >
             Contact
           </Link>
+          <a
+            href={leaveReviewLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-foreground hover:text-primary transition-colors text-lg"
+            onClick={closeMobileMenu}
+          >
+            Write a Review
+          </a>
 
           <div className="border-t border-border pt-6 flex flex-col gap-3">
             <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">

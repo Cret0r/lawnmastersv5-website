@@ -114,6 +114,84 @@ export const cityPages: CityPage[] = [
       },
     ],
   },
+  {
+    slug: "porterdale",
+    city: "Porterdale",
+    title: "Property Refresh & Landscaping in Porterdale, GA | Lawn Masters V5",
+    description:
+      "Bed makeovers, hardscape beds, pressure washing & full property cleanups for homes in and around Porterdale, GA. Free estimates — Se Habla Español.",
+    h1: "Property Transformations in Porterdale, GA",
+    intro:
+      "Lawn Masters V5 serves homes in and around Porterdale as part of our Newton County service area. We take properties that have gotten away from people and bring them back to a clean, cared-for look — cleanup, beds, pressure washing, all in one visit when possible.",
+    localAngle:
+      "Porterdale properties see the same overgrowth and bed-related work we handle across Newton County — beds that have gotten away from people, shrubs that need shaping, and driveways and walkways that build up mold and mildew staining in Georgia's humidity. A full property refresh addresses all of it in one visit.",
+    heroImage: "/hero-lawn-care-new.jpg",
+    neighborhoodsLine: "Serving homes in and around Porterdale, GA.",
+    faqs: [
+      {
+        question: "How much does a property refresh cost in Porterdale, GA?",
+        answer:
+          "Every refresh is priced to the property — lot size, condition, and what needs hauling away drive the number, so we never quote flat rates sight-unseen. The estimate is free: we walk the property with you, then text a written quote, usually the same day.",
+      },
+      {
+        question: "Do you offer pressure washing in Porterdale too?",
+        answer:
+          "Yes — driveway and exterior pressure washing is built into our refresh packages and is one of our most-requested services across Newton County. Georgia humidity puts mildew staining on concrete fast, so washing it as part of the refresh makes the whole property read new at once.",
+      },
+    ],
+  },
+  {
+    slug: "social-circle",
+    city: "Social Circle",
+    title: "Property Refresh & Landscaping in Social Circle, GA | Lawn Masters V5",
+    description:
+      "Bed makeovers, hardscape beds, pressure washing & full property cleanups for homes in and around Social Circle, GA. Free estimates — Se Habla Español.",
+    h1: "Property Transformations in Social Circle, GA",
+    intro:
+      "Lawn Masters V5 serves homes in and around Social Circle as part of our Newton County service area. We reset properties that have gotten overgrown or neglected — cleanup, bed work, pressure washing — and quote the job after seeing it, never sight-unseen.",
+    localAngle:
+      "Homes around Social Circle need the same core work we see across our service area: beds reset with weeding and fresh mulch, shrubs shaped, and driveways or walkways pressure washed to clear the mold and mildew staining Georgia's humidity causes. Most properties benefit from pairing a few of these in one visit.",
+    heroImage: "/lawn-care-mowing-stripes.jpg",
+    neighborhoodsLine: "Serving homes in and around Social Circle, GA.",
+    faqs: [
+      {
+        question: "How much does a property refresh cost in Social Circle, GA?",
+        answer:
+          "It depends on the property — lot size and condition set the number, so we quote after seeing it, never blind. Estimates are free and fast, and because we route multiple properties per visit across the area, scheduling stays efficient.",
+      },
+      {
+        question: "What areas around Social Circle do you serve?",
+        answer:
+          "We serve homes in and around Social Circle as part of our wider Newton County service area, which also covers Covington, Conyers, Oxford, Porterdale, and Monroe. If you're just outside that area, call or text and we'll let you know if we can route you efficiently.",
+      },
+    ],
+  },
+  {
+    slug: "monroe",
+    city: "Monroe",
+    title: "Property Refresh & Landscaping in Monroe, GA | Lawn Masters V5",
+    description:
+      "Bed makeovers, hardscape beds, pressure washing & full property cleanups for homes in and around Monroe, GA. Free estimates — Se Habla Español.",
+    h1: "Property Transformations in Monroe, GA",
+    intro:
+      "Lawn Masters V5 serves homes in and around Monroe as part of our Newton County service area. We take on properties that need a reset — overgrowth cleared, beds rebuilt, surfaces pressure washed — and quote every job after walking the property with you.",
+    localAngle:
+      "Properties around Monroe need the same work we handle across the service area: full cleanups for yards that have gotten away from people, bed makeovers with fresh mulch and crisp edges, and pressure washing to clear the mildew staining that builds up fast on concrete in Georgia's humidity.",
+    heroImage: "/hero-landscaping-lush-garden.jpg",
+    neighborhoodsLine: "Serving homes in and around Monroe, GA.",
+    faqs: [
+      {
+        question: "How much does a property refresh cost in Monroe, GA?",
+        answer:
+          "Every refresh is priced to the property — lot size, how far gone the yard is, and what needs hauling away drive the number. The estimate is free: we walk the property with you, then text a written quote, usually the same day.",
+      },
+      {
+        question: "Do you clean up overgrown properties in Monroe, GA?",
+        answer:
+          "Yes — overgrown properties are common work for us. A yard that's gotten away from you usually needs a bigger first-visit cleanup to reset it, and we account for that at the free on-site estimate so there are no surprises once work starts.",
+      },
+    ],
+  },
 ]
 
 export function getCityPage(slug: string): CityPage | undefined {

@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer"
 import { AnnouncementBar } from "@/components/announcement-bar"
 import { GalleryItemCard } from "@/components/gallery-item-card"
 import { ReviewCard } from "@/components/review-card"
+import { HowItWorks } from "@/components/how-it-works"
 import { springRush } from "@/lib/spring-rush-content"
 import { reviews, googleReviewLink, leaveReviewLink } from "@/lib/reviews-data"
 import { BUSINESS } from "@/lib/business-info"
@@ -49,31 +50,37 @@ export default async function Home() {
       icon: Flower2,
       title: "Flower Bed Makeovers",
       description: "Weeds out, crisp edges, fresh mulch or pine straw.",
+      slug: "flower-bed-makeovers",
     },
     {
       icon: Fence,
       title: "Rock & Hardscape Beds",
       description: "Low-maintenance beds that stay clean all year.",
+      slug: "rock-hardscape-beds",
     },
     {
       icon: SprayCan,
       title: "Pressure Washing",
       description: "Driveways, sidewalks, walkways, patios.",
+      slug: "pressure-washing",
     },
     {
       icon: LeafyGreen,
       title: "Leaf & Property Cleanups",
       description: "Front and back, hauled or blown to the wood line.",
+      slug: "leaf-property-cleanups",
     },
     {
       icon: Droplets,
       title: "Exterior Window Washing",
       description: "Streak-free exterior glass.",
+      slug: "exterior-window-washing",
     },
     {
       icon: TreePine,
       title: "Landscape Design",
       description: "Custom garden design, planting plans, and full landscape installations.",
+      slug: "landscape-design",
     },
   ]
 
@@ -445,7 +452,10 @@ export default async function Home() {
                     <service.icon className="w-7 h-7 text-primary" />
                   </div>
                   <h3 className="text-lg font-semibold text-foreground mb-2">{service.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{service.description}</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed mb-3">{service.description}</p>
+                  <Link href={`/services/${service.slug}`} className="text-sm font-medium text-primary hover:underline inline-flex items-center gap-1">
+                    Learn more <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
                 </CardContent>
               </Card>
             ))}
@@ -460,6 +470,8 @@ export default async function Home() {
           </div>
         </div>
       </section>
+
+      <HowItWorks />
 
       {/* Portfolio fallback — only shown when there's nothing featured above
           (no stock photos; real work only comes from the admin gallery). */}

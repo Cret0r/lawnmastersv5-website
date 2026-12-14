@@ -58,6 +58,31 @@ export async function getPublishedGalleryItems(): Promise<GalleryItem[]> {
   }
 }
 
+// Per-service pages (/services/[slug]) — real photos matching the service's
+// gallery category, newest first. Returns [] (never throws) if the category
+// has nothing published yet; callers hide the photo block rather than
+// falling back to a stock image.
+export async function getGalleryItemsByCategory(category: GalleryCategory, limit = 3): Promise<GalleryItem[]> {
+  try {
+    const supabase = createAdminClient()
+    const { data, error } = await supabase
+      .from("gallery_items")
+      .select("*")
+      .eq("published", true)
+      .eq("category", category)
+      .order("created_at", { ascending: false })
+      .limit(limit)
+
+    if (error) {
+      console.error("Gallery-by-category fetch failed:", error.message)
+      return []
+    }
+    return (data as GalleryItem[]) ?? []
+  } catch {
+    return []
+  }
+}
+
 // Homepage "Real Before & After Transformations" section — admin-controlled
 // via the Feature star in /admin's Gallery tab. Ordered by sort_order,
 // which the Homepage-order Move Up/Down buttons write — independent of

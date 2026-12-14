@@ -27,17 +27,17 @@ export function Footer() {
             <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider">Services</h4>
             <ul className="space-y-2.5">
               <li>
-                <Link href="/services" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
+                <Link href="/services/flower-bed-makeovers" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
                   Flower Bed Makeovers
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
+                <Link href="/services/landscape-design" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
                   Landscape Design
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
+                <Link href="/services/rock-hardscape-beds" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
                   Hardscaping
                 </Link>
               </li>
@@ -47,8 +47,18 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
+                <Link href="/services/pressure-washing" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
                   Pressure Washing
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/leaf-property-cleanups" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
+                  Leaf & Property Cleanups
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/exterior-window-washing" className="text-sm text-primary-foreground/70 hover:text-primary transition-colors">
+                  Exterior Window Washing
                 </Link>
               </li>
             </ul>
@@ -100,6 +110,12 @@ export function Footer() {
                 <Link href="/lawn-care/conyers" className="hover:text-primary transition-colors">Conyers</Link>
                 {" · "}
                 <Link href="/lawn-care/oxford" className="hover:text-primary transition-colors">Oxford</Link>
+                {" · "}
+                <Link href="/lawn-care/porterdale" className="hover:text-primary transition-colors">Porterdale</Link>
+                {" · "}
+                <Link href="/lawn-care/social-circle" className="hover:text-primary transition-colors">Social Circle</Link>
+                {" · "}
+                <Link href="/lawn-care/monroe" className="hover:text-primary transition-colors">Monroe</Link>
               </p>
               <p>
                 <a href={BUSINESS.telHref} className="hover:text-primary transition-colors">
