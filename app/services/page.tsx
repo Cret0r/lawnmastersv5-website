@@ -28,6 +28,7 @@ export default function ServicesPage() {
     {
       icon: Flower2,
       title: "Flower Bed Makeovers",
+      slug: "flower-bed-makeovers",
       description:
         "Weeds out, crisp edges, fresh mulch or pine straw — bring tired, overgrown beds back to a clean, defined look.",
       features: [
@@ -41,6 +42,7 @@ export default function ServicesPage() {
     {
       icon: Fence,
       title: "Rock & Hardscape Beds",
+      slug: "rock-hardscape-beds",
       description:
         "Low-maintenance rock and hardscape beds that stay clean all year, plus patios, walkways, and retaining walls built to last.",
       features: [
@@ -54,6 +56,7 @@ export default function ServicesPage() {
     {
       icon: SprayCan,
       title: "Pressure Washing",
+      slug: "pressure-washing",
       description:
         "Bring your outdoor surfaces back to life with our professional pressure washing services. We remove years of dirt, grime, mold, and stains from driveways, sidewalks, patios, decks, and building exteriors.",
       features: [
@@ -67,6 +70,7 @@ export default function ServicesPage() {
     {
       icon: LeafyGreen,
       title: "Leaf & Property Cleanups",
+      slug: "leaf-property-cleanups",
       description:
         "Front and back, hauled or blown to the wood line — full-property cleanups that handle the heavy lifting for you.",
       features: [
@@ -80,6 +84,7 @@ export default function ServicesPage() {
     {
       icon: Droplets,
       title: "Exterior Window Washing",
+      slug: "exterior-window-washing",
       description: "Streak-free exterior glass — finish off a property refresh with windows that actually show it.",
       features: [
         "Interior and exterior glass cleaning",
@@ -91,6 +96,7 @@ export default function ServicesPage() {
     {
       icon: TreePine,
       title: "Landscape Design & Installation",
+      slug: "landscape-design",
       description:
         "Transform your property with custom landscape designs that reflect your style and enhance your home's curb appeal. From concept to completion, we handle every detail.",
       features: [
@@ -154,7 +160,7 @@ export default function ServicesPage() {
                     </div>
                     <div className="md:col-span-2">
                       <h4 className="text-sm font-semibold text-foreground mb-4 uppercase tracking-wider">What we provide:</h4>
-                      <ul className="space-y-3">
+                      <ul className="space-y-3 mb-4">
                         {service.features.map((feature, idx) => (
                           <li key={idx} className="flex items-start gap-3">
                             <CheckCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
@@ -162,6 +168,9 @@ export default function ServicesPage() {
                           </li>
                         ))}
                       </ul>
+                      <Link href={`/services/${service.slug}`} className="text-sm font-medium text-primary hover:underline">
+                        Learn more →
+                      </Link>
                     </div>
                   </div>
                 </CardContent>
